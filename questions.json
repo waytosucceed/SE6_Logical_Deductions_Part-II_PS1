@@ -1,0 +1,271 @@
+{
+  "heading": "SE6_Statement And Argument (Type I)",
+  "topics": [
+    {
+      "heading": "Statement And Argument (Type I)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "<b>Statement:</b><br>Should there be a complete ban on the registration of new vehicles in large cities like Tokyo or London?<br><br><b>William’s Argument:</b> Yes. This is the only way to reduce traffic congestion and air pollution.<br><b>Hannah’s Argument:</b> No. People have the right to buy vehicles if they can afford them."
+    ],
+    "options": [
+      { "text": "Only William’s argument is strong" },
+      { "text": "Only Hannah’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "<b>Statement:</b><br>Should non-vegetarian food be totally banned in a country?<br><br><b>Rohan’s Argument:</b> Yes. It is expensive and beyond the means of most people.<br><b>Emily’s Argument:</b> No. Nothing should be banned in a democratic country."
+    ],
+    "options": [
+      { "text": "Only Rohan’s argument is strong" },
+      { "text": "Only Emily’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Both arguments are weak" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "<b>Statement:</b><br>Should a developing country adopt computerization in industries?<br><br><b>Liam’s Argument:</b> No. Computerization requires heavy investment and may waste money.<br><b>Sophia’s Argument:</b> Yes. When advanced countries are adopting computerization, we should not lag behind."
+    ],
+    "options": [
+      { "text": "Only Liam’s argument is strong" },
+      { "text": "Only Sophia’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Both arguments are weak" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "<b>Statement:</b><br>Should personal income tax be abolished?<br><br><b>Aarav’s Argument:</b> Yes. It will motivate people to earn more.<br><b>Natalie’s Argument:</b> No. Individuals should share a part of their income for social welfare."
+    ],
+    "options": [
+      { "text": "Only Aarav’s argument is strong" },
+      { "text": "Only Natalie’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "<b>Statement:</b><br>Should industries install high chimneys?<br><br><b>Kevin’s Argument:</b> Yes. High chimneys reduce pollution at ground level.<br><b>Olivia’s Argument:</b> No. They increase pollution in the upper atmosphere."
+    ],
+    "options": [
+      { "text": "Only Kevin’s argument is strong" },
+      { "text": "Only Olivia’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "<b>Statement:</b><br>Should the judiciary be independent of the executive?<br><br><b>James’s Argument:</b> Yes. This helps control misuse of power by the executive.<br><b>Hannah’s Argument:</b> No. The executive will not be able to take firm decisions."
+    ],
+    "options": [
+      { "text": "Only James’s argument is strong" },
+      { "text": "Only Hannah’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "<b>Statement:</b><br>Should internal assessment in colleges be abolished?<br><br><b>Riya’s Argument:</b> Yes. This will reduce the chances of favoritism by teachers.<br><b>Mark’s Argument:</b> No. Teaching faculty will lose control over students."
+    ],
+    "options": [
+      { "text": "Only Riya’s argument is strong" },
+      { "text": "Only Mark’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "<b>Statement:</b><br>Should mobile phones be banned during class time?<br><br><b>Daniel’s Argument:</b> Yes. Mobile phones distract students from learning.<br><b>Aisha’s Argument:</b> No. Students enjoy using mobile phones."
+    ],
+    "options": [
+      { "text": "Only Daniel’s argument is strong" },
+      { "text": "Only Aisha’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "<b>Statement:</b><br>Should fashionable dresses be banned?<br><br><b>Emily’s Argument:</b> Yes. Fashion changes frequently, leading to increased consumption of clothes.<br><b>Daniel’s Argument:</b> No. Fashion is a form of self-expression and a personal right."
+    ],
+    "options": [
+      { "text": "Only Emily’s argument is strong" },
+      { "text": "Only Daniel’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "<b>Statement:</b><br>Should street food vendors be banned in urban areas?<br><br><b>Ravi’s Argument:</b> Yes. Some people don't prefer eating from food vendors.<br><b>Emma’s Argument:</b> Yes. Some people prefer eating in restaurants."
+    ],
+    "options": [
+      { "text": "Only Ravi’s argument is strong" },
+      { "text": "Only Emma’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "<b>Statement:</b><br>Should there be a world government?<br><br><b>Lucas’s Argument:</b> Yes. It will help eliminate tensions among nations.<br><b>Sophia’s Argument:</b> No. Powerful and developed countries will dominate such a government."
+    ],
+    "options": [
+      { "text": "Only Lucas’s argument is strong" },
+      { "text": "Only Sophia’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "<b>Statement:</b><br>Should the system of formal education beyond graduation be scrapped?<br><br><b>Ethan’s Argument:</b> Yes. This will allow people to start working at an earlier age.<br><b>Maya’s Argument:</b> No. It will reduce depth and specialization of knowledge."
+    ],
+    "options": [
+      { "text": "Only Ethan’s argument is strong" },
+      { "text": "Only Maya’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "<b>Statement:</b><br>Should the central government establish well-equipped hospitals in every administrative sub-division?<br><br><b>Arjun’s Argument:</b> Yes. Ensuring citizens’ health is the primary responsibility of the government.<br><b>Nina’s Argument:</b> No. Society should help the government as this is not feasible alone."
+    ],
+    "options": [
+      { "text": "Only Arjun’s argument is strong" },
+      { "text": "Only Nina’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "<b>Statement:</b><br>Should the retirement age of government employees be increased due to longer life expectancy?<br><br><b>Ryan’s Argument:</b> Yes. Many other countries have already increased the retirement age.<br><b>Priya’s Argument:</b> Yes. It is a genuine demand of a large number of employees."
+    ],
+    "options": [
+      { "text": "Only Ryan’s argument is strong" },
+      { "text": "Only Priya’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "<b>Statement:</b><br>Should there be a restriction on the number of one-day international cricket matches played by a country in a year?<br><br><b>Chris’s Argument:</b> No. Every country should be free to play as many matches as it wants.<br><b>Aiden’s Argument:</b> Yes. Too many matches can lead to player burnout and health issues."
+    ],
+    "options": [
+      { "text": "Only Chris’s argument is strong" },
+      { "text": "Only Aiden’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "<b>Statement:</b><br>Should there be only one type of school system up to secondary education in a country?<br><br><b>Leo’s Argument:</b> Yes. Some Western countries already follow this system.<br><b>Sara’s Argument:</b> No. Urban and rural areas have different educational needs."
+    ],
+    "options": [
+      { "text": "Only Leo’s argument is strong" },
+      { "text": "Only Sara’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "<b>Statement:</b><br>Should there be a complete ban on pesticides used for fruit-growing plants and trees?<br><br><b>Karan’s Argument:</b> No. Crops will be destroyed by pests, causing heavy financial loss to farmers.<br><b>Isabella’s Argument:</b> Yes. Pesticide chemicals enter fruits and cause serious health hazards."
+    ],
+    "options": [
+      { "text": "Only Karan’s argument is strong" },
+      { "text": "Only Isabella’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "<b>Statement:</b><br>Should students be forced to choose a specific career path early in life?<br><br><b>Olivia’s Argument:</b> Yes. It will save time in the future.<br><b>Lucas’s Argument:</b> No. Career choice depends on individual interests and abilities."
+    ],
+    "options": [
+      { "text": "Only Olivia’s argument is strong" },
+      { "text": "Only Lucas’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "<b>Statement:</b><br>Should all small household goods shops be closed in big cities?<br><br><b>Mohit’s Argument:</b> No. Shop owners will lose their livelihoods.<br><b>Claire’s Argument:</b> Yes. People prefer shopping malls, so small shops may not survive."
+    ],
+    "options": [
+      { "text": "Only Mohit’s argument is strong" },
+      { "text": "Only Claire’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "<b>Statement:</b><br>Should people be restricted from choosing their own hobbies?<br><br><b>Noah’s Argument:</b> Yes. Some hobbies may not be useful.<br><b>Ava’s Argument:</b> No. Hobbies are personal choices and help in relaxation and creativity."
+    ],
+    "options": [
+      { "text": "Only Noah’s argument is strong" },
+      { "text": "Only Ava’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
